@@ -99,7 +99,7 @@ Confira todos os vídeos de apresentação acadêmica, planejamento e demonstra�
 
 ### 📋 Apresentações e planejamento
 - [▶️ Sprint 1 — ABP-1](https://youtu.be/mRPE58jU3zM?si=8tJALptV5QcUEH29)
-- [▶️ Sprint 2 — ABP-2](https://youtu.be/sX606tKYDiU?si=PtFGuOJlH06fYAC7)
+- [▶️ Sprint 2 — ABP-1](https://youtu.be/sX606tKYDiU?si=PtFGuOJlH06fYAC7)
 - [▶️ Sprint 3 — ABP-1](https://youtu.be/T1-knBlZC-E?si=DuJj5UL9UYLOSIPX)
 
 ### 💻 Demonstrações e funcionalidades
